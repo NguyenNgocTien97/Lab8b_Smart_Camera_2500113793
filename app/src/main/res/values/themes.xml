@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Chủ đề ứng dụng chính dựa trên Material 3 -->
+    <style name="Base.Theme.VLSCSmartCamera" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Có thể thêm tùy biến màu sắc tại đây -->
+    </style>
+
+    <style name="Theme.VLSCSmartCamera" parent="Base.Theme.VLSCSmartCamera" />
+</resources>
